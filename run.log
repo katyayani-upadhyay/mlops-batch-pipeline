@@ -1,0 +1,25 @@
+2026-03-28 21:57:39,764 - INFO - Job started
+2026-03-28 21:57:39,765 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 21:57:39,780 - ERROR - Error: Missing 'close' column
+2026-03-28 21:57:39,780 - INFO - Job failed
+2026-03-28 22:02:52,132 - INFO - Job started
+2026-03-28 22:02:52,133 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 22:02:52,145 - ERROR - Error: Missing 'close' column
+2026-03-28 22:02:52,145 - INFO - Job failed
+2026-03-28 22:03:57,886 - INFO - Job started
+2026-03-28 22:03:57,887 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 22:03:57,899 - ERROR - Error: Missing 'close' column
+2026-03-28 22:03:57,900 - INFO - Job failed
+2026-03-28 22:14:20,078 - INFO - Job started
+2026-03-28 22:14:20,085 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 22:14:20,102 - ERROR - Error: Missing 'close' column. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-03-28 22:14:20,102 - INFO - Job failed
+2026-03-28 22:18:01,849 - INFO - Job started
+2026-03-28 22:18:01,850 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 22:18:01,863 - ERROR - Error: Missing 'close' column. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-03-28 22:18:01,863 - INFO - Job failed
+2026-03-28 22:28:19,932 - INFO - Job started
+2026-03-28 22:28:19,933 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-03-28 22:28:19,947 - INFO - Rows loaded: 10000
+2026-03-28 22:28:19,959 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 26, 'seed': 42, 'status': 'success'}
+2026-03-28 22:28:19,959 - INFO - Job completed successfully
